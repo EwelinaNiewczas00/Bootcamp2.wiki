@@ -78,3 +78,53 @@ Druga część mojej ściągi – nawigacja, edycja tekstu i debugowanie.
 
 > **💡 Pro-tip dla Data Science:** > W PyCharmie używaj `Alt` + `Enter` na podkreślonych błędach – to najszybszy sposób na naprawę brakujących importów w Pandas czy NumPy!
 
+# 🍎 Mac Shortcuts Cheat Sheet (PyCharm & VS Code)
+
+Moja osobista ściąga ze skrótów na macOS. 
+
+## 🐍 PyCharm (macOS Edition)
+
+| Akcja | Skrót (macOS) |
+| :--- | :--- |
+| **Szukaj wszystkiego** | `Shift` + `Shift` (2x Shift) |
+| **Formatuj kod (PEP8)** | `Cmd` + `Opt` + `L` |
+| **Commit zmian** | `Cmd` + `K` |
+| **Push na GitHub** | `Cmd` + `Shift` + `K` |
+| **Magic Fix (żarówka)** | `Opt` + `Enter` |
+| **Komentarz** | `Cmd` + `/` |
+| **Uruchom skrypt** | `Ctrl` + `R` |
+| **Idź do definicji** | `Cmd` + `B` |
+| **Preferencje (Ustawienia)** | `Cmd` + `,` (przecinek) |
+
+---
+
+## 🟦 VS Code (macOS Edition)
+
+| Akcja | Skrót (macOS) |
+| :--- | :--- |
+| **Szukaj pliku** | `Cmd` + `P` |
+| **Paleta komend** | `Cmd` + `Shift` + `P` |
+| **Terminal** | `Ctrl` + `` ` `` |
+| **Formatuj kod** | `Shift` + `Opt` + `F` |
+| **Przesuń linię góra/dół** | `Opt` + `↑ / ↓` |
+| **Zaznacz następne wystąpienie** | `Cmd` + `D` |
+| **Panel boczny (B/A)** | `Cmd` + `B` |
+
+---
+
+## 🛠️ Nawigacja i Edycja (Shared Logic)
+
+| Akcja | PyCharm (macOS) | VS Code (macOS) |
+| :--- | :--- | :--- |
+| **Ostatnio otwarte pliki** | `Cmd` + `E` | `Cmd` + `P` |
+| **Idź do linii** | `Cmd` + `L` | `Ctrl` + `G` |
+| **Znajdź w projekcie** | `Cmd` + `Shift` + `F` | `Cmd` + `Shift` + `F` |
+| **Wielokursor** | `Opt` + `Shift` + `Klik` | `Opt` + `Klik` |
+| **Usuń całą linię** | `Cmd` + `Backspace` | `Cmd` + `Shift` + `K` |
+
+---
+
+> **🍎 Mac Tip:** Jeśli szukasz pliku `.gitignore` w Finderze (poza PyCharmem), użyj `Cmd` + `Shift` + `.` (kropka), żeby pokazać ukryte pliki!
+
+
+
