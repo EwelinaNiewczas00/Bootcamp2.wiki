@@ -37,25 +37,44 @@ Moja osobista ściąga ze skrótów klawiszowych, żeby kodować szybciej i nie 
 
 
 
-Akcja,PyCharm,VS Code
-Ostatnio otwarte pliki,Ctrl + E,Ctrl + Tab
-Idź do konkretnej linii,Ctrl + G,Ctrl + G
-Znajdź i zamień (w pliku),Ctrl + R,Ctrl + H
-Znajdź i zamień (w projekcie),Ctrl + Shift + R,Ctrl + Shift + H
-Zamknij aktywną kartę,Ctrl + F4,Ctrl + W
-Akcja,PyCharm,VS Code
-Ostatnio otwarte pliki,Ctrl + E,Ctrl + Tab
-Idź do konkretnej linii,Ctrl + G,Ctrl + G
-Znajdź i zamień (w pliku),Ctrl + R,Ctrl + H
-Znajdź i zamień (w projekcie),Ctrl + Shift + R,Ctrl + Shift + H
-Zamknij aktywną kartę,Ctrl + F4,Ctrl + W
-<html><head></head><body>
-Akcja | PyCharm | VS Code
--- | -- | --
-Postaw Breakpoint | Ctrl + F8 (klik na margines) | F9
-Podgląd zmiennej (Quick pop-up) | Ctrl + Shift + I | Ctrl + Shift + I
-Wyczyść konsolę/terminal | Ctrl + L (w terminalu) | Ctrl + L
-Przerwij działanie skryptu | Ctrl + F2 | Shift + F5
+# 🚀 Zaawansowane Skróty Klawiszowe (PyCharm & VS Code)
 
-</body></html>
+Druga część mojej ściągi – nawigacja, edycja tekstu i debugowanie.
+
+## 🕵️‍♀️ Nawigacja i Szukanie (Gdzie ja to mam?)
+
+| Akcja | PyCharm (Win/Linux) | VS Code (Win/Linux) |
+| :--- | :--- | :--- |
+| **Ostatnio otwarte pliki** | `Ctrl` + `E` | `Ctrl` + `Tab` |
+| **Idź do konkretnej linii** | `Ctrl` + `G` | `Ctrl` + `G` |
+| **Znajdź i zamień (w pliku)** | `Ctrl` + `R` | `Ctrl` + `H` |
+| **Znajdź i zamień (w projekcie)** | `Ctrl` + `Shift` + `R` | `Ctrl` + `Shift` + `H` |
+| **Zamknij aktywną kartę** | `Ctrl` + `F4` | `Ctrl` + `W` |
+
+---
+
+## 🛠️ Magia Edycji (Pisanie 2x Szybciej)
+
+| Akcja | PyCharm (Win/Linux) | VS Code (Win/Linux) |
+| :--- | :--- | :--- |
+| **Wielokursor (klonowanie)** | `Alt` + `Shift` + `Klik` | `Alt` + `Klik` |
+| **Usuń całą linię** | `Ctrl` + `Y` | `Ctrl` + `Shift` + `K` |
+| **Rozszerz zaznaczenie** | `Ctrl` + `W` | `Shift` + `Alt` + `→` |
+| **Zwiń/Rozwiń blok kodu** | `Ctrl` + `.` | `Ctrl` + `Shift` + `[` / `]` |
+| **Otocz kod (if/try/for)** | `Ctrl` + `Alt` + `T` | (Wtyczki / Snippets) |
+
+---
+
+## 🧪 Data Science & Debugging (Ratunek!)
+
+| Akcja | PyCharm (Win/Linux) | VS Code (Win/Linux) |
+| :--- | :--- | :--- |
+| **Postaw Breakpoint** | `Ctrl` + `F8` | `F9` |
+| **Podgląd zmiennej (Pop-up)** | `Ctrl` + `Shift` + `I` | `Ctrl` + `Shift` + `I` |
+| **Wyczyść konsolę** | `Ctrl` + `L` (w terminalu) | `Ctrl` + `L` |
+| **Przerwij skrypt (Stop)** | `Ctrl` + `F2` | `Shift` + `F5` |
+
+---
+
+> **💡 Pro-tip dla Data Science:** > W PyCharmie używaj `Alt` + `Enter` na podkreślonych błędach – to najszybszy sposób na naprawę brakujących importów w Pandas czy NumPy!
 
